@@ -1,0 +1,15 @@
+{% extends 'restaurants/base.html' %}
+
+{% block content %}
+<h1>My Restaurants</h1>
+<ul>
+    {% for restaurant in restaurants %}
+        <li>
+            {{ restaurant.name }} - 
+            <a href="#">Add/Edit Menu</a> <!-- later connect form for menu -->
+        </li>
+    {% empty %}
+        <li>You don’t own any restaurants yet.</li>
+    {% endfor %}
+</ul>
+{% endblock %}
